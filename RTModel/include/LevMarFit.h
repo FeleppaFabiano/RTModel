@@ -5,6 +5,7 @@
 #include "bumper.h"
 #include <regex>
 #include <filesystem>
+#include <vector>
 
 //using namespace std;
 using namespace std::filesystem;
@@ -46,6 +47,9 @@ class LevMar {
 	int consnumber, * consindex;
 	double* constraints, * consleft, * consright, * consvars;
 	int modnumber;
+	
+	int nlens; // number of lenses, set by the option nlenses in LevMar.ini
+	std::vector<double> vbmpr; // parameters in the format of VBMicrolensing::LightCurve
 
 	double tmaxmax;
 	double maxmaxsum;
